@@ -1,0 +1,13 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Large training results & datasets
+runs/
+datasets/
+*.zip
+*.tar.gz
+
+# Local settings
+.vscode/
+.DS_Store
